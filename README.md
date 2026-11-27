@@ -14,6 +14,12 @@ Official signed Android APK releases for **Aura Browser** (Chromium `158.0.8127.
 | **Universal** *(All Phones & Tablets)* | `arm64-v8a` + `armeabi-v7a` | `158.0.8127.42` | [AuraBrowser-Universal-v2.0.0.apk](https://github.com/EduBolthey/Aura-Browser-Releases/releases/download/v2.0.0/AuraBrowser-Universal-v2.0.0.apk) | `408.82 MB` | `bb054a57fc0fe024e9b8aa13c819a64b7c816abfff4458e6af01a7078e9f050e` |
 | **ARM32** *(32-bit Android 10+ Devices)* | `armeabi-v7a` | `158.0.8127.42` | [AuraBrowser-arm-v2.0.0.apk](https://github.com/EduBolthey/Aura-Browser-Releases/releases/download/v2.0.0/AuraBrowser-arm-v2.0.0.apk) | `201.89 MB` | `4aac6ea779c8afa063ac59d04d6b483406aafc41f8c14b8c5e6a27108825efc9` |
 
+## Install & Upgrade Notes
+
+- **Locked Release Signing Key (`102c3c98ded0701420be09803a77a06c233f8141178aeb35adbcc398618f2e6e`)**: Every official v2.0.0+ release uses one permanent release key, so all future updates install smoothly in place.
+- **Upgrading from an older test/CI build**: If Android says `App not installed as package conflicts with an existing package`, uninstall your old test copy once (on Xiaomi HyperOS/MIUI, also remove any Dual Apps / Second Space copy) before installing v2.0.0.
+- **System Requirements**: Android 10+ (API 29–36). Choose **ARM64** for modern 64-bit devices (including Xiaomi Pad 6), or **Universal** if unsure of your device ABI.
+
 ## Highlights in v2.0.0
 
 - **Chromium `158.0.8127.42`**: Modern web compatibility and Chrome Web Store / `.crx` desktop extension support with bundled uBlock Origin.
