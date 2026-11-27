@@ -1,0 +1,26 @@
+Aura Browser Third-Party Notices & Attributions
+================================================
+
+Aura Browser is distributed under the BSD 3-Clause License (see LICENSE).
+
+This project incorporates work and architecture from the following open-source projects:
+
+1. The Chromium Authors
+   - Core web engine and Android browser shell.
+   - Android Phone & Tablet builds (Universal, ARM64, ARM32): Chromium 158.0.8127.42.
+   - License: BSD 3-Clause License.
+
+2. Kiwi Browser (Geometry OU)
+   - Original Android Chromium overlay and early extension integration architecture.
+   - Copyright (c) 2022, Geometry OU (Kiwi Browser).
+   - License: BSD 3-Clause License.
+
+3. Bare Browser Contributors
+   - Android phone and tablet Chromium 158 (is_desktop_android) patches, GLES/Vulkan fallback,
+     tablet toolbar layout compatibility fixes, and WebExtensions runtime.
+   - License: BSD 3-Clause License.
+
+4. uBlock Origin (Raymond Hill & contributors)
+   - Bundled extension package distributed under GPL-3.0 in upstream Android builds.
+
+Neither Google LLC, Geometry OU, nor Bare Browser contributors endorse or sponsor Aura Browser.
