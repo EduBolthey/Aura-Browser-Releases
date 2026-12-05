@@ -1,7 +1,7 @@
-Aura Browser Third-Party Notices & Attributions
+Kivaro Browser Third-Party Notices & Attributions
 ================================================
 
-Aura Browser is distributed under the BSD 3-Clause License (see LICENSE).
+Kivaro Browser is distributed under the BSD 3-Clause License (see LICENSE).
 
 This project incorporates work and architecture from the following open-source projects:
 
@@ -23,4 +23,4 @@ This project incorporates work and architecture from the following open-source p
 4. uBlock Origin (Raymond Hill & contributors)
    - Bundled extension package distributed under GPL-3.0 in upstream Android builds.
 
-Neither Google LLC, Geometry OU, nor Bare Browser contributors endorse or sponsor Aura Browser.
+Neither Google LLC, Geometry OU, nor Bare Browser contributors endorse or sponsor Kivaro Browser.
